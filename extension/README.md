@@ -22,7 +22,7 @@ MV3 扩展, 修掉 Best Buy 注册在 zh-CN 环境下的 non ISO-8859-1 报错; 
 
 ```js
 window.__iso8859Fix
-// {version: "0.2.0"}
+// {version: "0.2.1"}
 ```
 
 有版本号说明内容脚本已在 `document_start` 注入主世界

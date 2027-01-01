@@ -247,7 +247,7 @@ if (!browser.contexts().length) await browser.newContext(config.browser.contextO
 
 2026-12-31 在 macOS Chrome (Playwright MCP 经 CDP 附着) 上验证:
 
-- 页面 `window.__iso8859Fix` 为 `{version: "0.2.0"}`, 同页 `new Date().toString()` 仍是 `(中国标准时间)`, 说明只清洗了头, 没动语言环境
+- 页面 `window.__iso8859Fix` 为 `{version: "0.2.1"}`, 同页 `new Date().toString()` 仍是 `(中国标准时间)`, 说明只清洗了头, 没动语言环境
 - 提交后 `alerts: []`, 不再有 non ISO-8859-1 报错
 - 出站 `x-grid-b` 为 `{"sT":"GMT+0800", ...}`, `sL` 仍是 `zh-CN`
 - `POST /identity/createAccount` 返回 200, 服务端回 `CIA_CA_002` (邮箱已注册), 说明请求已正常到达

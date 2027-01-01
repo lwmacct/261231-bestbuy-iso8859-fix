@@ -68,5 +68,5 @@
     return origSetRequestHeader.call(this, name, value);
   };
 
-  window.__iso8859Fix = { version: '0.2.0' };
+  window.__iso8859Fix = { version: '0.2.1' };
 })();

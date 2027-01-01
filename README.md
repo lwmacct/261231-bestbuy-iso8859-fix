@@ -44,7 +44,7 @@ Failed to execute 'fetch' on 'Window': Failed to read the 'headers' property fro
 
 ```js
 window.__iso8859Fix
-// 扩展: {version: "0.2.0"}
+// 扩展: {version: "0.2.1"}
 // 用户脚本: {version: "userscript-0.2.1"}
 ```
 
@@ -68,6 +68,7 @@ window.__iso8859Fix
 | 改了代码不生效 | 未打包扩展不会自动重载 | 在扩展管理页点该扩展的刷新按钮 |
 | 扩展 ID 变了 | 未打包扩展的 ID 由目录路径哈希决定 | 正常现象, 不影响使用 |
 | 换机器后失效 | 扩展没有跟过去 | 重新走一遍加载流程 |
+| 安装页作者显示 `<未设置>`, 或版本还是旧的 | 拿到的是 CDN 缓存的旧文件 | 等几分钟再试, 或用带 commit 的固定链接重装; 已安装的脚本在管理面板里点更新 |
 | 还是报错 | 站点脚本结构变了 | 提 issue, 附上控制台报错和 `window.__iso8859Fix` 的值 |
 | 会绕过风控吗 | 不会 | 只清洗请求头里的非法字符, 不伪造指纹 |
 
