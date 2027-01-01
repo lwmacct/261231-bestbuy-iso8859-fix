@@ -2,7 +2,7 @@
 // @name         Best Buy ISO-8859-1 Header Fix
 // @namespace    https://github.com/lwmacct/261231-bestbuy-iso8859-fix
 // @author       lwmacct
-// @version      0.2.0
+// @version      0.2.1
 // @description  清洗 fetch/XHR 请求头里的非 ISO-8859-1 字符, 修掉 zh-CN 环境下 Best Buy 注册报错
 // @match        https://www.bestbuy.com/*
 // @run-at       document-start
@@ -74,5 +74,5 @@
     return origSetRequestHeader.call(this, name, value);
   };
 
-  window.__iso8859Fix = { version: 'userscript-0.2.0' };
+  window.__iso8859Fix = { version: 'userscript-0.2.1' };
 })();

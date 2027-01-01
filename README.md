@@ -45,7 +45,7 @@ Failed to execute 'fetch' on 'Window': Failed to read the 'headers' property fro
 ```js
 window.__iso8859Fix
 // 扩展: {version: "0.2.0"}
-// 用户脚本: {version: "userscript-0.2.0"}
+// 用户脚本: {version: "userscript-0.2.1"}
 ```
 
 能看到版本号, 说明脚本已经在站点脚本之前注入
