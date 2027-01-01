@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "ISO-8859-1 Header Fix",
+  "version": "0.2.0",
+  "description": "Removes non ISO-8859-1 characters from fetch/XHR header values. Works around Best Buy signup failing in zh-CN locale.",
+  "minimum_chrome_version": "111",
+  "author": "lwmacct",
+  "homepage_url": "https://github.com/lwmacct/261231-bestbuy-iso8859-fix",
+  "content_scripts": [
+    {
+      "matches": ["https://www.bestbuy.com/*"],
+      "js": ["fix.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}

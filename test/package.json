@@ -1,0 +1,12 @@
+{
+  "name": "bestbuy-iso8859-fix-test",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node repro.js",
+    "test:ext": "node repro.js --ext"
+  },
+  "dependencies": {
+    "playwright-core": "1.67.0-alpha-2026-12-17"
+  }
+}
